@@ -1,0 +1,11 @@
+# Archivos compilados y ejecutables
+p
+program
+*.o
+*.out
+
+# Directorios de dependencias o subproyectos
+php-src/
+
+# Configuraciones del editor
+.vscode/
